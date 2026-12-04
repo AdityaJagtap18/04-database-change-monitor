@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+data/events/*.jsonl
+data/events/*.json
+*.log
+.DS_Store
